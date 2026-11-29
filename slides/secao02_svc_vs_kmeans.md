@@ -5,7 +5,7 @@ Tempo total: ~7min20 (limite 7min30). Rótulo dos slides: **SVC VS. K-MEANS**.
 | Slide | Título | Figura | Tempo |
 |---|---|---|---|
 | 1 | O conjunto Iris | `figuras/slide1_iris.png` | 1:00 |
-| 2 | K-Means × SVC: o que muda | tabela (sem figura) | 1:20 |
+| 2 | K-Means × SVC: o que muda | `figuras/slide2_iris_kmeans_x_svc.png` | 1:20 |
 | 3 | Resultado lado a lado | `figuras/slide3_iris_kmeans_svc.png` | 2:00 |
 | 4 | Como o SVC chega aos grupos | `figuras/slide4_iris_svc_q.png` | 1:30 |
 | 5 | Sensibilidade e conclusão | `figuras/slide5_iris_sensibilidade.png` | 1:30 |
@@ -31,7 +31,7 @@ O Iris é o conjunto clássico de Fisher, de 1936: 150 flores, 50 de cada espéc
 
 ## Slide 2 — K-Means × SVC: o que muda
 
-**Texto no slide (tabela)**
+**Figura:** `figuras/slide2_iris_kmeans_x_svc.png` (a tabela abaixo, gerada pelo script)
 
 | | K-Means | SVC |
 |---|---|---|
@@ -53,7 +53,7 @@ O K-Means procura k centróides que minimizam a soma das distâncias ao quadrado
 
 **Figura:** `figuras/slide3_iris_kmeans_svc.png`
 
-**Tabela no slide** (mesmos q e p do artigo; entre parênteses, o valor do artigo)
+**Tabela completa** (mesmos q e p do artigo; entre parênteses, o valor do artigo). No slide vai só o resumo do 3º tópico abaixo; a tabela fica para as perguntas.
 
 | PCs | q | p | Clusters SVC | Erros SVC | ARI SVC | Erros K-Means | ARI K-Means |
 |---|---|---|---|---|---|---|---|
@@ -67,6 +67,7 @@ Rodapé: *erros = cada cluster recebe a espécie majoritária; ARI = 1 é parti�
 
 - SVC achou 4 clusters: a virginica foi partida em 2, como no artigo
 - 79 das 150 flores ficaram fora da esfera (BSVs, pontos vazados): o SVC separa pelos núcleos densos
+- Com 3 e 4 PCs: SVC com 4 e 14 erros (iguais ao artigo); K-Means com 16 e 16
 
 **Fala (2:00)**
 

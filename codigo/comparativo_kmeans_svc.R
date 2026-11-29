@@ -104,7 +104,34 @@ legend("topright", levels(y), col = cores, pch = forma, bty = "n")
 dev.off()
 
 # ==============================================================================
-# IMAGEM 2 (SLIDE 3): espécies reais x K-Means x SVC
+# IMAGEM 2 (SLIDE 2): o que muda entre K-Means e SVC
+# ==============================================================================
+linhas <- rbind(
+  c("Ideia",              "k centróides; cada ponto vai para o mais próximo", "menor esfera que engloba os dados no espaço do kernel"),
+  c("O que escolher",     "k (nº de clusters)",                "q (escala do kernel) e p (fração de outliers)"),
+  c("Nº de clusters",     "definido antes",                    "surge como consequência de q e p"),
+  c("Formato dos grupos", "convexo (fronteiras retas)",        "qualquer formato (contornos da esfera)"),
+  c("Outliers",           "todo ponto entra em algum grupo",   "pontos fora da esfera (BSVs)"),
+  c("Solução",            "depende do sorteio inicial",        "única para q e p fixos"),
+  c("Custo",              "baixo: ~ n · k por iteração",       "alto: otimização + teste de todos os pares"))
+nl <- nrow(linhas)
+xs <- c(0, 0.175, 0.545)                        # início de cada coluna
+
+png("figuras/slide2_iris_kmeans_x_svc.png", width = 1600, height = 640, res = 140)
+par(mar = c(0, 0, 0, 0))
+plot.new(); plot.window(xlim = c(0, 1), ylim = c(0, nl + 1), xaxs = "i", yaxs = "i")
+rect(0, nl, 1, nl + 1, col = "#1F4E79", border = NA)
+text(xs[2:3] + 0.012, nl + 0.5, c("K-Means", "SVC"), adj = 0, col = "white", font = 2, cex = 1.15)
+for (i in seq_len(nl)) {
+  yc <- nl - i + 0.5
+  if (i %% 2 == 0) rect(0, yc - 0.5, 1, yc + 0.5, col = "#F1F5F9", border = NA)
+  text(xs[1] + 0.012, yc, linhas[i, 1], adj = 0, font = 2, col = "#1F4E79")
+  text(xs[2:3] + 0.012, yc, linhas[i, 2:3], adj = 0, col = "#0F172A")
+}
+dev.off()
+
+# ==============================================================================
+# IMAGEM 3 (SLIDE 3): espécies reais x K-Means x SVC
 # ==============================================================================
 titulo <- function(principal, sub) {
   title(principal, line = 1.8, cex.main = 1.15)
@@ -143,7 +170,7 @@ legend("bottom", leg, col = c(cores, "gray30", "black", "black", "black"), pch =
 dev.off()
 
 # ==============================================================================
-# IMAGEM 3 (SLIDE 4): como o nº de clusters do SVC surge conforme q cresce
+# IMAGEM 4 (SLIDE 4): como o nº de clusters do SVC surge conforme q cresce
 # ==============================================================================
 qs <- c(0.02, 0.05, 0.1, 0.2, 0.3, 0.5, 0.75, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5,
         5, 5.5, 6, 6.5, 7, 7.5, 8, 9, 10, 12, 15)
@@ -192,7 +219,7 @@ for (i in 1:2) {
 dev.off()
 
 # ==============================================================================
-# IMAGEM 4 (SLIDE 5): sensibilidade aos parâmetros de cada método
+# IMAGEM 5 (SLIDE 5): sensibilidade aos parâmetros de cada método
 # ==============================================================================
 qg <- c(1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12)
 pg <- (1:8) / 10
