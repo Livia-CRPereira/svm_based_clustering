@@ -97,8 +97,7 @@ Mas como chegar em q igual a 6 e p igual a 0,6? O SVC funciona de forma divisiva
 
 **Texto no slide**
 
-- SVC supera o K-Means em 25 de 88 pares (q, p), todos com p ≥ 0,4
-- Sem rótulos, encontrar essa região é difícil
+- SVC supera o K-Means em 25 de 88 pares (q, p), todos com p ≥ 0,4; sem rótulos, achar essa região é difícil
 - K-Means: um parâmetro (k), estável com nstart = 20, roda em ~2 ms (SVC: 0,1 a 0,5 s)
 - Iris tem grupos compactos: o K-Means basta. Formatos curvos → SVC (próxima seção)
 
