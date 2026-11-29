@@ -9,6 +9,7 @@ Este repositório reúne os slides (em LaTeX/Beamer) e os materiais de apoio da 
 - Fundamentos: revisão de SVM, truque do kernel e SVDD (*Support Vector Domain Description*)
 - O algoritmo SVC: esfera mínima no espaço de características e atribuição de clusters
 - Efeito dos hiperparâmetros (kernel e regularização) nos clusters encontrados
+- Comparativo entre SVC e K-Means no conjunto Iris (reproduzindo o experimento de Ben-Hur et al., 2001)
 - Aplicação ilustrativa em uma base de filmes (considerando apenas as notas)
 - Extra: impacto da redução de dimensionalidade nos resultados do SVC
 
@@ -29,6 +30,7 @@ Este repositório reúne os slides (em LaTeX/Beamer) e os materiais de apoio da 
 ├── figuras/                # imagens usadas nos slides
 ├── codigo/                 # scripts da aplicação e dos experimentos
 ├── dados/                  # bases de dados utilizada
+├── slides/                 # texto dos slides e roteiro de fala
 └── README.md
 ```
 
