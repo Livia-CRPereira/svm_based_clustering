@@ -65,7 +65,7 @@ Rodapé: *erros = cada cluster recebe a espécie majoritária; ARI = 1 é parti�
 
 **Texto no slide**
 
-- SVC achou 4 clusters: a virginica foi partida em 2, como no artigo
+- SVC achou 4 clusters: a virginica foi partida em 2, como no artigo original
 - 79 das 150 flores ficaram fora da esfera (BSVs, pontos vazados): o SVC separa pelos núcleos densos
 - Com 3 e 4 PCs: SVC com 4 e 14 erros (iguais ao artigo); K-Means com 16 e 16
 
@@ -115,11 +115,11 @@ Generalizando, no mapa da esquerda testamos 88 combinações de q e p. O SVC só
 - **Por que o ARI e os erros às vezes discordam?** O ARI penaliza clusters a mais (a virginica partida em 2); a contagem de erros, não.
 - **Como o SVC foi implementado?** One-class SVM do pacote kernlab (com kernel gaussiano equivale à menor esfera, com ν = p) + rotulagem do artigo: dois pontos ficam no mesmo cluster se os 20 pontos amostrados no segmento entre eles estão dentro da esfera; os clusters são as componentes conexas, e os BSVs vão para o cluster do vizinho mais próximo.
 
-## Referências para o slide final
+## Referências (já no slide de Referências do deck)
 
 - Fisher, R. A. (1936). The use of multiple measurements in taxonomic problems. *Annals of Eugenics*, 7(2), 179–188.
-- MacQueen, J. (1967). Some methods for classification and analysis of multivariate observations. In *Proceedings of the Fifth Berkeley Symposium on Mathematical Statistics and Probability* (Vol. 1, pp. 281–297).
 - Hubert, L., & Arabie, P. (1985). Comparing partitions. *Journal of Classification*, 2(1), 193–218.
+- MacQueen, J. (1967). Some methods for classification and analysis of multivariate observations. In *Proceedings of the Fifth Berkeley Symposium on Mathematical Statistics and Probability* (Vol. 1, pp. 281–297). University of California Press.
 
 ## Como reproduzir
 
@@ -129,4 +129,4 @@ Na raiz do repositório (pacotes `kernlab` e `mclust`):
 Rscript codigo/comparativo_kmeans_svc.R
 ```
 
-Leva menos de 1 minuto, gera as 4 figuras em `figuras/` e imprime as tabelas usadas nos slides 3 a 5.
+Leva menos de 1 minuto, gera as 5 figuras em `figuras/` e imprime as tabelas usadas nos slides 3 a 5.
