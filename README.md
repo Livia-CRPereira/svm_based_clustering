@@ -1,16 +1,14 @@
 # Support Vector Clustering (SVC)
 
-Apresentação sobre **Clusterização baseada em SVM** (*Support Vector Clustering*), desenvolvida como parte da disciplina de Aprendizado de Máquina na Universidade Federal de Minas Gerais (UFMG).
+Apresentação sobre **Clusterização baseada em SVM** (*Support Vector Clustering*), desenvolvida como parte da disciplina de Estatística Multivariada na Universidade Federal de Minas Gerais (UFMG).
 
 ## Sobre o projeto
 
-Este repositório reúne os slides (em LaTeX/Beamer) e os materiais de apoio da apresentação sobre o método SVC, incluindo:
+Este repositório reúne os slides e os materiais de apoio da apresentação sobre o método SVC, incluindo:
 
-- Fundamentos: revisão de SVM, truque do kernel e SVDD (*Support Vector Domain Description*)
-- O algoritmo SVC: esfera mínima no espaço de características e atribuição de clusters
-- Efeito dos hiperparâmetros (kernel e regularização) nos clusters encontrados
+- Fundamentos e efeito dos hiperparâmetros (kernel e regularização) nos clusters encontrados
 - Comparativo entre SVC e K-Means no conjunto Iris (reproduzindo o experimento de Ben-Hur et al., 2001)
-- Aplicação ilustrativa em uma base de filmes (considerando apenas as notas)
+- Aplicação ilustrativa em uma base real
 - Extra: impacto da redução de dimensionalidade nos resultados do SVC
 
 ## Integrantes
